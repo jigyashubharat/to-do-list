@@ -28,7 +28,7 @@ to-do-app/
 ├── index.html # Main HTML structure
 ├── style.css # App styling and responsive design
 ├── script.js # JavaScript logic (not uploaded here)
-├── pencil.png # Image shown when no tasks exist
+├── pencil.png # Image shown when no tasks exist.
 
 Use Here --- https://jigyashubharat.github.io/to-do-list/
 
